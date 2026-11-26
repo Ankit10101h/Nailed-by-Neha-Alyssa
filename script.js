@@ -100,7 +100,7 @@ document.querySelectorAll('.category-option').forEach((option) => {
         <div class="price-group-heading"><h3>${price}</h3><span>${groupedProducts[price].length} ${groupedProducts[price].length === 1 ? 'design' : 'designs'}</span></div>
         <div class="design-group-grid">${groupedProducts[price].map((product) => `
           <article class="design-card">
-            <img src="images/${product.image}" alt="${product.alt}" loading="lazy">
+            <img src="${product.image}" alt="${product.alt}" loading="lazy">
             <div class="design-info"><div><h3>${product.name}</h3><p>Handmade press-on nails</p></div><span class="design-price">${product.price}</span></div>
             <a class="design-order" href="${whatsappLink(category, product)}" target="_blank" rel="noreferrer">Order this set <span>↗</span></a>
           </article>
@@ -125,7 +125,7 @@ const featuredReview = {
   rating: 10,
   scale: 10,
   text: '10/10',
-  image: 'images/review-10-out-of-10.jpg',
+  image: 'review-10-out-of-10.jpg',
   featured: true,
 };
 
