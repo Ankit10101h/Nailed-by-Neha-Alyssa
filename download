@@ -1,0 +1,10 @@
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Local tooling output
+node_modules/
+dist/
+*.log
